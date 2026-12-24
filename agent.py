@@ -18,7 +18,7 @@ GROQ_URL = "https://api.groq.com/openai/v1"
 def web_search(query: str) -> str:
     """Search the web with DuckDuckGo. Input is a short search query."""
     try:
-        results = DDGS().text(query, max_results=4)
+        results = DDGS().text(query, max_results=8)
     except Exception as error:
         return f"Search failed: {error}"
 
